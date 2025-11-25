@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "env": {
+    "BASE_URL": "https://ophim1.com",
+    "NEXT_PUBLIC_BASE_URL": "https://ophim1.com",
+    "IMG_URL": "https://img.ophim.live/uploads/movies/"
+  },
+  "functions": {
+    "src/app/**/*.js": {
+      "maxDuration": 30
+    }
+  }
+}
